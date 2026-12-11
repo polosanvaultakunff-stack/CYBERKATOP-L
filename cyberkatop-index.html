@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CYBERKATOP — belajar cybersecurity, keamanan web, jaringan, dan bug bounty secara legal.">
+  <title>CYBERKATOP | Cybersecurity Learning Lab</title>
+  <style>
+    :root{--bg:#070b10;--panel:#101923;--line:#203342;--green:#39f58a;--muted:#a9bac7;--white:#f4fbff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(ellipse at 80% 0%,#123126 0,transparent 36%),var(--bg);color:var(--white);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1080px,92%);margin:auto}
+    header{border-bottom:1px solid #1a2a35;background:#070b10e8;position:sticky;top:0;backdrop-filter:blur(12px);z-index:5}
+    nav{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:18px}
+    .brand{font-weight:900;letter-spacing:1.5px;color:var(--green);font-size:1.25rem}
+    .navlinks{display:flex;gap:20px;color:var(--muted);font-size:.92rem}
+    .hero{padding:88px 0 70px;display:grid;grid-template-columns:1.25fr .75fr;gap:35px;align-items:center}
+    .tag{display:inline-block;border:1px solid #236344;color:var(--green);padding:6px 11px;border-radius:99px;font-size:.78rem;letter-spacing:1px}
+    h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.02;margin:20px 0}
+    h1 span{color:var(--green)}
+    .lead{color:var(--muted);font-size:1.1rem;max-width:620px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:12px 18px;border-radius:9px;font-weight:750;border:1px solid var(--green)}
+    .primary{background:var(--green);color:#06110b}
+    .secondary{color:var(--green)}
+    .terminal{background:#0b131b;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 18px 70px #0008}
+    .dots{display:flex;gap:7px;margin-bottom:22px}.dots i{width:9px;height:9px;border-radius:50%;background:#36505e}
+    .terminal code{color:var(--green);font: .9rem/2.1 ui-monospace,monospace}
+    section{padding:55px 0}
+    .section-title{font-size:2rem;margin:0 0 8px}
+    .sub{color:var(--muted);margin:0 0 26px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .card{background:linear-gradient(145deg,#111d27,#0b1219);border:1px solid var(--line);border-radius:14px;padding:22px}
+    .num{color:var(--green);font:700 .85rem ui-monospace,monospace}
+    .card h3{margin:8px 0}.card p{color:var(--muted);margin:0}
+    .notice{border-left:3px solid var(--green);background:#0d1b17;padding:18px 20px;border-radius:8px;color:#c8d9d1}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;padding:60px 0 40px}.navlinks{gap:10px;font-size:.8rem}.grid{grid-template-columns:1fr}.terminal{display:none}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">CYBERKATOP</a>
+  <div class="navlinks"><a href="#materi">Materi</a><a href="#aturan">Etika</a></div>
+</nav></div></header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <span class="tag">CYBERSECURITY LEARNING LAB</span>
+      <h1>LEARN. EXPLORE.<br><span>SECURE.</span></h1>
+      <p class="lead">Belajar keamanan digital dari dasar. Kenali keamanan website, jaringan, dan bug bounty melalui latihan yang aman dan legal.</p>
+      <div class="actions"><a class="btn primary" href="#materi">Mulai belajar</a><a class="btn secondary" href="#aturan">Baca aturan lab</a></div>
+    </div>
+    <div class="terminal" aria-label="Ilustrasi terminal"><div class="dots"><i></i><i></i><i></i></div>
+      <code>&gt; initializing cyberkatop...<br>&gt; learning_mode: active<br>&gt; ethics_check: passed<br>&gt; status: ready_to_learn_</code>
+    </div>
+  </div>
+  <section id="materi"><div class="wrap">
+    <h2 class="section-title">Jalur pembelajaran</h2>
+    <p class="sub">Mulai dari konsep dasar, lalu lanjutkan ke latihan di lingkungan yang memang disediakan untuk belajar.</p>
+    <div class="grid">
+      <article class="card"><span class="num">01 / FUNDAMENTALS</span><h3>Dasar Cybersecurity</h3><p>Pelajari ancaman digital, autentikasi, privasi, dan cara melindungi akun.</p></article>
+      <article class="card"><span class="num">02 / WEB SECURITY</span><h3>Keamanan Website</h3><p>Pahami cara kerja web, HTTP, validasi input, dan risiko keamanan umum.</p></article>
+      <article class="card"><span class="num">03 / NETWORK SECURITY</span><h3>Keamanan Jaringan</h3><p>Kenali alamat IP, DNS, router, firewall, dan prinsip jaringan yang aman.</p></article>
+      <article class="card"><span class="num">04 / BUG BOUNTY</span><h3>Bug Bounty</h3><p>Belajar ruang lingkup program, pengujian berizin, dan cara menulis laporan temuan.</p></article>
+    </div>
+  </div></section>
+  <section id="aturan"><div class="wrap">
+    <h2 class="section-title">Belajar dengan etika</h2>
+    <p class="sub">Keamanan siber dimulai dengan tanggung jawab.</p>
+    <div class="notice">Uji hanya perangkat, akun, dan website milik sendiri atau yang secara jelas memberi izin. Jangan mengakses data orang lain, mengganggu layanan, atau mencoba melewati perlindungan tanpa izin.</div>
+  </div></section>
+</main>
+<footer><div class="wrap">© 2026 CYBERKATOP · Dibuat untuk pembelajaran cybersecurity yang aman dan legal.</div></footer>
+</body></html>
